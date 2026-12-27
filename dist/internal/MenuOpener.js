@@ -1,0 +1,3 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+// aria-expanded は、開閉するlav-cssのスクリプトが書き換える
+export const MenuOpener = ({ label, size, appearance, textWeight, icon, ...rest }) => (_jsxs("button", { ...rest, className: "dads-menu-list-box__opener", type: "button", "data-js-opener": true, "aria-expanded": "false", "data-size": size, "data-style": appearance, "data-text-weight": textWeight, children: [icon, label, _jsx("svg", { className: "dads-menu-list-box__opener-arrow", width: "16", height: "16", viewBox: "0 0 24 24", fill: "currentcolor", "aria-hidden": "true", children: _jsx("path", { d: "m20.5 6.6-8 8-8-8L3.1 8l9.4 9.4L21.9 8l-1.4-1.4Z" }) })] }));
