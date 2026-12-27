@@ -1,0 +1,28 @@
+/* 見本のページだけで使う */
+body {
+  margin: 0;
+  background: var(--lav-color-bg);
+  color: var(--lav-color-text);
+  font-family: var(--font-family-sans);
+}
+
+.sample-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  padding: 1rem 1.5rem;
+}
+
+.sample {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1rem 1.5rem 4rem;
+}
+
+.sample-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
